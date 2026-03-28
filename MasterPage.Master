@@ -1,0 +1,42 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="MasterPage.master.cs" Inherits="Student_Registration.MasterPage" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <style type="text/css">
+        .auto-style1 {
+            width: 100%;
+        }
+        .auto-style2 {
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <table class="auto-style1">
+            <tr>
+                <td>
+                    <asp:ImageButton ID="ImageButton1" runat="server" BorderStyle="Outset" Height="146px" ImageUrl="~/Images/images/header.jpg" OnClick="ImageButton1_Click" Width="1555px" />
+                </td>
+            </tr>
+            
+            <tr>
+                <td>
+                    <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                    </asp:ContentPlaceHolder>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <asp:ImageButton ID="ImageButton2" runat="server" CssClass="auto-style2" Height="146px" ImageUrl="~/Images/images/footer.png" Width="1564px" />
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
